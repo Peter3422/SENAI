@@ -1,6 +1,6 @@
-# Projetos e estudos de programação
+# SENAI — Desenvolvimento de Sistemas
 
-Repositório organizado a partir dos projetos e exercícios locais de programação. O conteúdo reúne atividades de formação, protótipos e aplicações acadêmicas em diferentes fases.
+Projetos e exercícios dos dois anos do curso técnico em Desenvolvimento de Sistemas no SENAI, de Gabriel Munhoz Peterlini. São 52 pastas de projetos e atividades, organizadas por área/matéria (a árvore do repositório não separa por semestre): 22 de PHP, 16 de front-end (HTML, CSS e JavaScript), 12 de Android e 2 de SQL.
 
 ## Organização
 
@@ -9,7 +9,7 @@ Repositório organizado a partir dos projetos e exercícios locais de programaç
 - [`projetos/mobile/android/`](projetos/mobile/android/): projetos Android e atividades com Java.
 - [`projetos/database/sql/`](projetos/database/sql/): exercícios SQL.
 
-## Projetos PHP
+## Projetos PHP (22)
 
 - [Arquivo de base](projetos/web/php/arquivo-de-base/)
 - [Aula 10](projetos/web/php/aula10/)
@@ -34,7 +34,7 @@ Repositório organizado a partir dos projetos e exercícios locais de programaç
 - [WMS — aula 9](projetos/web/php/wms-aula-9/)
 - [WMS PHP e Bootstrap](projetos/web/php/wms-php-bootstrap/)
 
-## Projetos front-end
+## Projetos front-end (16)
 
 - [Noções de AWS e Azure](projetos/web/front-end/aws-azure-basics/)
 - [Calculadora de exercícios](projetos/web/front-end/calculadora-de-exercicios/)
@@ -53,7 +53,7 @@ Repositório organizado a partir dos projetos e exercícios locais de programaç
 - [Página SENAI](projetos/web/front-end/senai-flashbang-e-video-1/)
 - [Site de restaurante](projetos/web/front-end/site-restaurante/)
 
-## Projetos Android
+## Projetos Android (12)
 
 - [Adivinhe o número](projetos/mobile/android/adivinhenumero/)
 - [AHKA](projetos/mobile/android/ahka/)
@@ -68,7 +68,7 @@ Repositório organizado a partir dos projetos e exercícios locais de programaç
 - [RPG](projetos/mobile/android/rpg/)
 - [Tarefa Android](projetos/mobile/android/tarefa-do-barreto2-0/)
 
-## SQL
+## SQL (2)
 
 - [Exercícios SQL 1](projetos/database/sql/sql-exercicios-1/scripts-sql/)
 - [Exercícios SQL 2](projetos/database/sql/sql-exercicios-2/)
